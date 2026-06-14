@@ -1,7 +1,8 @@
-<img width="1024" height="1536" alt="ChatGPT Image Jun 12, 2026, 08_20_24 PM" src="https://github.com/user-attachments/assets/64af0468-8af7-4b18-b8d3-231c71b241dd" /># Bank-Loan-Analytics-Dashboard
+
 This Power BI dashboard provides insights into bank loan applications, funded amounts, repayments, interest rates, DTI ratios, and loan performance analysis. The project helps stakeholders monitor lending performance and identify loan trends using interactive visualizations.
 
 Dashboard Features
+
 Summary Dashboard
 Good Loan vs Bad Loan Analysis
 Funded Amount vs Repayment
@@ -32,7 +33,11 @@ Excel / CSV Dataset
 
 Screenshots
 Summary Dashboard
+<img width="1431" height="806" alt="Screenshot 2026-06-10 220334" src="https://github.com/user-attachments/assets/9bc8b80c-3407-4964-9e7e-0e9bc49f872e" />
+
 Summary Dashboard
+<img width="1440" height="806" alt="Screenshot 2026-06-10 220341" src="https://github.com/user-attachments/assets/e0088ea3-1004-4bd3-9ae8-fec1c14725af" />
+
 
 Overview Dashboard
 Overview Dashboard
@@ -41,6 +46,7 @@ Majority of loans are categorized as good loans.
 Debt consolidation is the most common loan purpose.
 Fully paid loans contribute the highest repayment amount.
 Mortgage and rent categories dominate home ownership segments.
+
 Author
 Sebak Karmakar
 
